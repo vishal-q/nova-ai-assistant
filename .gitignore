@@ -1,0 +1,41 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.env
+.venv
+
+# Data & temp files
+data/audio/*.wav
+data/chroma_db/
+data/models/
+logs/*.log
+logs/*.txt
+logs/*.py
+
+# Large model files
+*.onnx
+*.tflite
+*.bin
+*.gguf
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/settings.json
+.idea/
+*.swp
+
+# Secrets
+*.env
+secrets.py

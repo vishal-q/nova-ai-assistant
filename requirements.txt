@@ -1,0 +1,58 @@
+# =============================================================================
+# NOVA Assistant — Python Dependencies
+# =============================================================================
+# Install all with:
+#   pip install -r requirements.txt
+#
+# Some packages require extra setup — see README.md for full instructions.
+# =============================================================================
+
+# ── Core / Utilities ──────────────────────────────────────────────────────
+numpy>=1.24.0
+pathlib2>=2.3.7; python_version < "3.4"
+requests>=2.31.0
+
+# ── Audio ─────────────────────────────────────────────────────────────────
+PyAudio>=0.2.13           # Microphone I/O (requires PortAudio system library)
+sounddevice>=0.4.6        # Audio playback for TTS output
+soundfile>=0.12.1         # WAV file I/O for playback
+
+# ── Wake Word ─────────────────────────────────────────────────────────────
+openwakeword>=0.6.0       # "Hey Nova" wake word engine
+
+# ── Speech-to-Text ────────────────────────────────────────────────────────
+faster-whisper>=1.0.0     # Fast Whisper (CTranslate2 backend) — RECOMMENDED
+# openai-whisper>=20231117  # Alternative: original Whisper (slower, heavier)
+# vosk>=0.3.45              # Alternative: lightweight offline ASR
+
+# ── LLM / AI Brain ────────────────────────────────────────────────────────
+# Ollama runs as a separate process — install from https://ollama.com
+# No Python package needed; we call the REST API directly via requests
+
+# ── Text-to-Speech ────────────────────────────────────────────────────────
+pyttsx3>=2.90             # Windows SAPI TTS (always-available offline fallback)
+# TTS>=0.22.0               # Coqui TTS (heavier, higher quality — optional)
+# piper-tts is a binary — download from https://github.com/rhasspy/piper/releases
+
+# ── Memory ────────────────────────────────────────────────────────────────
+chromadb>=0.4.0           # Vector memory store (semantic search)
+# SQLite is part of Python standard library — no install needed
+
+# ── Automation / Tools ────────────────────────────────────────────────────
+pyautogui>=0.9.54         # Screen automation & media key presses
+keyboard>=0.13.5          # Global hotkeys and media key control
+
+# ── Volume Control ────────────────────────────────────────────────────────
+pycaw>=20230407           # Windows Core Audio API (precise volume control)
+comtypes>=1.2.0           # COM interface used by pycaw
+
+# ── Web Search ────────────────────────────────────────────────────────────
+duckduckgo-search>=6.1.0  # DuckDuckGo search without API key
+
+# ── Optional: Pygame for audio playback ───────────────────────────────────
+# pygame>=2.5.0
+
+# ── Dev / Testing (optional) ──────────────────────────────────────────────
+# pytest>=7.4.0
+# black>=23.0
+# isort>=5.12
